@@ -1,0 +1,715 @@
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What is the leave year period? [/INST] The leave year runs from 1st April to 31st March. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+How many casual leaves are allowed per year? [/INST] Employees are entitled to 12 paid casual leaves per leave year. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Are casual leaves paid? [/INST] Yes, all 12 casual leaves provided annually are paid. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Can casual leaves be carried forward? [/INST] Yes, casual leaves are carry-forwardable. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Are weekly offs included in leave calculation? [/INST] No, leaves are calculated on working days only and do not include intervening weekly offs. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Are holidays counted in leave calculation? [/INST] No, holidays are not included in leave calculation. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What is the notice period for 1 day leave? [/INST] Employees must inform the company at least 3 days in advance for 1 day of leave. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What is the notice period for 3 consecutive days leave? [/INST] Employees must inform the company at least 5 days in advance for 3 consecutive days of leave. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What is the notice period for more than 5 consecutive days leave? [/INST] Employees must inform the company at least 20 days in advance for leaves exceeding 5 consecutive days. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+How many short leaves are allowed per month? [/INST] Employees are granted 2 short leaves per month. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What is the maximum duration of a short leave? [/INST] Each short leave must not exceed 2 hours. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What happens if a short leave exceeds 2 hours? [/INST] If a short leave exceeds 2 hours, it will be considered as a half-day leave. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Is compensation required for short leave? [/INST] Yes, employees must compensate by working an extra 2 hours within 5 working days. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Within how many days must short leave compensation be completed? [/INST] Compensatory work must be completed within 5 working days. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Is medical proof required for sick leave? [/INST] Yes, if medical leave exceeds 2 days, a medical report must be submitted to HR for verification. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Who must approve leave requests? [/INST] Leave requests require approval from the reporting person to avoid salary deductions. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Are new joiners eligible for leave? [/INST] Yes, new joiners are covered from their date of joining and leave is prorated until 31st March. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Is leave prorated for mid-year joiners? [/INST] Yes, leave eligibility is prorated from the date of joining until 31st March. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Who maintains leave records? [/INST] The HR department maintains accurate records of leave balances, usage, and compensatory hours. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Can misuse of leave result in disciplinary action? [/INST] Yes, failure to follow procedures or misuse of leave benefits may result in disciplinary action including salary deductions and termination. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+I informed only 1 day before taking 1 day leave. Is it valid? [/INST] No, for 1 day leave you must inform the company at least 3 days in advance. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+I want to take 6 consecutive days leave. How early should I apply? [/INST] You must inform the company at least 20 days in advance for leaves exceeding 5 consecutive days. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+I took 3 short leaves this month. Is that allowed? [/INST] No, only 2 short leaves are allowed per month. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+I was sick for 3 days but did not submit a medical report. Is that compliant? [/INST] No, if medical leave exceeds 2 days, a medical report must be submitted to HR for verification. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Can the company modify the leave policy? [/INST] Yes, Unikwork Systems LLP reserves the right to amend or modify the leave policy at its discretion and employees will be informed in advance. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Can I compensate short leave during lunch break? [/INST] No, no work during lunch breaks is permitted for compensation. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Can I split compensatory hours between morning and evening? [/INST] Yes, compensatory work hours can be adjusted one hour in the morning and one hour in the evening. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Does leave calculation include weekends between leave days? [/INST] No, intervening weekly offs are not included in leave calculation. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Is approval mandatory to avoid salary deduction? [/INST] Yes, leave requests require approval from the reporting person to avoid salary deductions. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Does the policy apply to trainees? [/INST] Yes, trainees are covered except those who do not sign a contract. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+When does the leave policy take effect? [/INST] The leave policy is effective from 1st April 2023. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What is the purpose of the leave policy at Unikwork System LLP? [/INST] The purpose is to provide employees with information about leaves and holidays and ensure they have time to celebrate festivals, rest, and spend time with family and friends. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+When did the leave policy become effective? [/INST] The policy became effective on 1st April, 2023. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Who does this leave policy apply to? [/INST] It applies to all permanent employees and trainees, except trainees who do not sign a contract and have specific employment conditions. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Are new joiners covered under the leave policy? [/INST] Yes, all new joiners are covered from their date of joining. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What is the leave calendar year defined in the policy? [/INST] The leave calendar year runs from 1st April to 31st March. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+How is leave eligibility calculated for new joiners? [/INST] Leave eligibility for new joiners is prorated from their joining date until 31st March. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Are weekly offs included when calculating leaves? [/INST] No, leaves are calculated on working days only and do not include weekly offs or holidays. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+How many casual leaves are employees entitled to each year? [/INST] Employees are entitled to 12 paid casual leaves per calendar year. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Can casual leaves be carried forward? [/INST] Yes, casual leaves are carry-forwardable for future use. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+How many days in advance must an employee inform the company for one day of leave? [/INST] Employees must inform the company at least 3 days in advance for one day of leave. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What notice is required for three consecutive days of leave? [/INST] Employees must give at least 5 days advance notice. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What is the advance notice requirement for leave exceeding five consecutive days? [/INST] Employees must provide at least 20 days advance notice. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What must an employee submit for a medical emergency leave lasting more than two days? [/INST] A medical report must be submitted to HR for verification. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Whose approval is required for leave requests? [/INST] Leave requests require approval from the reporting person. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What may happen if leave is taken without approval? [/INST] It may result in salary deductions. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+How many short leaves are employees allowed per month? [/INST] Employees are granted 2 short leaves per month. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What is the maximum duration of a short leave? [/INST] Each short leave must not exceed 2 hours. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What happens if an employee needs more than two hours off? [/INST] It will be considered a half-day leave. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What must employees do after taking a short leave? [/INST] They must compensate by working an extra 2 hours within 5 working days. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+When must compensatory hours be completed? [/INST] Within 5 working days. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+When can compensatory hours be scheduled? [/INST] After 6:30 PM, early morning, or by adjusting one hour in the morning and one hour in the evening. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Can employees work during lunch breaks to compensate short leave time? [/INST] No, work during lunch breaks is not permitted. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Who maintains leave records? [/INST] The HR department maintains leave records. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What does HR track regarding leave? [/INST] HR tracks leave balances, usage, and compensatory hours. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Who monitors short leaves for compliance? [/INST] Management monitors short leaves. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What happens if employees misuse leave benefits? [/INST] They may face disciplinary action, including salary deductions and termination. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What could happen if an employee fails to follow the leave application procedure? [/INST] Disciplinary action may be taken, including salary deductions and termination. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Can the company modify the leave policy? [/INST] Yes, Unikwork Systems LLP reserves the right to amend or modify the policy. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Will employees be informed about changes to the policy? [/INST] Yes, employees will be informed in advance of any changes. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Why is this leave policy important for employees? [/INST] It promotes a healthy work-life balance while ensuring smooth organizational operations. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Does the policy allow time for festival celebrations? [/INST] Yes, it allows time to celebrate festival holidays. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Are trainees without contracts covered under this policy? [/INST] No, trainees without contracts and with specific employment conditions are excluded. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Do leave calculations include holidays? [/INST] No, holidays are not included in leave calculations. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Is prior approval required to avoid salary deductions? [/INST] Yes, approval from the reporting person is required. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+If an employee takes a short leave, how many extra hours must they work? [/INST] They must work an extra 2 hours. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Within how many days must short leave compensatory work be completed? [/INST] Within 5 working days. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Is management responsible for observing short leave usage? [/INST] Yes, management observes short leaves. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What is the consequence of failing to adhere to the leave policy? [/INST] Disciplinary action may be taken. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Can leave misuse lead to termination? [/INST] Yes, termination may occur as per the disciplinary policy. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Do employees need to provide documentation for extended medical leave? [/INST] Yes, a medical report is required for medical emergencies lasting more than two days. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What type of leave is granted for up to two hours? [/INST] A short leave is granted. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What if an employee takes more than the allowed short leaves? [/INST] Additional time beyond the allowed limit may be treated as half-day leave. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Is compensatory work during lunch allowed? [/INST] No, compensatory work during lunch breaks is not allowed. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Are leave balances tracked? [/INST] Yes, HR maintains accurate leave balances. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Who approved the leave policy? [/INST] The policy approver is Nirav Vavadiya (CEO). </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Who created the leave policy? [/INST] Shraddha Shah (HR) created the policy. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Is the leave policy confidential? [/INST] No, it is for internal use only. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Does the leave policy apply from the joining date of new employees? [/INST] Yes, new joiners are covered from their joining date. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+If an employee takes a short leave, can they adjust hours across the day? [/INST] Yes, they may adjust one hour in the morning and one hour in the evening. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Can compensatory hours be worked after 6:30 PM? [/INST] Yes, compensatory hours can be scheduled after 6:30 PM. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What is the maximum number of casual leaves per year? [/INST] 12 paid casual leaves per calendar year. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Are casual leaves paid? [/INST] Yes, they are paid casual leaves. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Can employees use casual leaves at their convenience? [/INST] Yes, they can utilize them at their convenience. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+If leave exceeds five days, what notice is required? [/INST] 20 days advance notice is required. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What ensures smooth operations while employees take leave? [/INST] Adhering to the leave policy guidelines ensures smooth operations. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Do employees need approval before taking leave? [/INST] Yes, approval from the reporting person is required. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Are short leaves limited each month? [/INST] Yes, employees can take only 2 short leaves per month. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What is the policy's stance on leave misuse? [/INST] Misuse may result in disciplinary action. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Does the policy encourage work-life balance? [/INST] Yes, it promotes a healthy work-life balance. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Is HR responsible for tracking compensatory hours? [/INST] Yes, HR tracks compensatory hours. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What happens if short leave compensation is not completed within 5 days? [/INST] It would be considered non-compliance with the policy and subject to monitoring. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Do employees need to follow notice rules for casual leave? [/INST] Yes, employees must follow the specified advance notice requirements. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Is the company allowed to update the leave policy anytime? [/INST] Yes, the company may amend or modify the policy at its discretion. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Will staff be told before policy updates take effect? [/INST] Yes, employees will be informed in advance. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Do leave calculations consider only working days? [/INST] Yes, only working days are considered. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What is required for leave longer than two days due to illness? [/INST] A medical report must be submitted to HR. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Can employees compensate short leave by arriving early? [/INST] Yes, they can come early in the morning to compensate. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Who ensures adherence to short leave rules? [/INST] Management ensures adherence. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Is policy misuse subject to the company disciplinary policy? [/INST] Yes, disciplinary action follows the company disciplinary policy. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What is the main benefit of this leave policy? [/INST] It supports employee well-being and smooth company operations. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What is the version number of the leave policy? [/INST] The leave policy is Version 1.0. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+On what date was the leave policy document issued? [/INST] The document date is 26.02.2024. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Is the leave policy intended for external distribution? [/INST] No, it is for internal use only. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Does the policy cover employees from their first working day? [/INST] Yes, new joiners are covered from their date of joining. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Are intervening holidays counted when calculating leave days? [/INST] No, intervening holidays are not included in leave calculations. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+If an employee joins mid-year, how are their leaves calculated? [/INST] Their leave eligibility is prorated from the joining date until 31st March. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Can an employee take casual leave without advance notice? [/INST] No, employees must provide advance notice according to the specified timelines. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What advance notice is required for taking five or fewer consecutive leave days? [/INST] 3 days in advance for 1 day of leave and 5 days in advance for 3 consecutive days of leave. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+If an employee plans a long vacation exceeding five days, when should they inform the company? [/INST] They must inform the company at least 20 days in advance. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Is submitting proof mandatory for medical emergencies longer than two days? [/INST] Yes, a medical report must be submitted to HR for verification. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Who must approve leave to prevent salary deductions? [/INST] The reporting person must approve the leave request. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What is the maximum number of short leaves allowed in one month? [/INST] A maximum of 2 short leaves are allowed per month. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+If an employee takes a short leave of two hours, what is required afterward? [/INST] They must compensate by working an extra 2 hours within 5 working days. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Can compensatory hours be completed by splitting time between morning and evening? [/INST] Yes, employees can adjust one hour in the morning and one hour in the evening. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Is working through lunch permitted to compensate for short leave? [/INST] No, work during lunch breaks is not permitted. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What happens if an employee takes more than two hours off? [/INST] It will be considered a half-day leave. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Are short leaves automatically approved? [/INST] No, they are observed and monitored by management. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Which department maintains leave balances and usage records? [/INST] The HR department maintains these records. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What information does HR monitor regarding leave? [/INST] HR monitors leave balances, leave usage, and compensatory hours. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Who ensures employees comply with short leave rules? [/INST] Management monitors and ensures compliance. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What could happen if an employee ignores the leave application procedure? [/INST] They may face disciplinary action including salary deductions and termination. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Is misuse of leave benefits considered a policy violation? [/INST] Yes, misuse of leave benefits is considered a violation. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Can policy violations lead to termination? [/INST] Yes, violations may result in termination as per the disciplinary policy. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Does the company have authority to revise the leave policy? [/INST] Yes, Unikwork Systems LLP reserves the right to amend or modify the policy. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Will employees be notified before policy amendments take effect? [/INST] Yes, employees will be informed in advance. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What is the policy designed to promote among employees? [/INST] It is designed to promote a healthy work-life balance. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Does the leave policy support time for rest and recuperation? [/INST] Yes, it allows employees time to rest and recuperate. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Are employees allowed to carry forward unused casual leave? [/INST] Yes, unused casual leave can be carried forward. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+If an employee fails to compensate for a short leave within five working days, what does it indicate? [/INST] It indicates non-adherence to the policy and is subject to monitoring. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Can compensatory hours be completed by working after regular office hours? [/INST] Yes, compensatory hours can be scheduled after 6:30 PM. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Does the leave policy include weekly offs in leave deductions? [/INST] No, weekly offs are not included. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Are trainees with specific employment conditions always covered under this policy? [/INST] No, trainees without contracts and with specific employment conditions are excluded. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Is approval required even for a single day of leave? [/INST] Yes, approval from the reporting person is required. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What is the benefit of maintaining accurate leave records? [/INST] It ensures proper tracking of leave balances, usage, and compensatory hours. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Can an employee compensate short leave by coming early to work? [/INST] Yes, they can come early in the morning to compensate. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Is taking leave without following notice rules considered misuse? [/INST] Yes, failing to follow procedures may be treated as misuse and lead to disciplinary action. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Do employees have flexibility in scheduling compensatory hours? [/INST] Yes, they may schedule compensatory hours after 6:30 PM, early morning, or split between morning and evening. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Does the policy encourage employees to adhere to guidelines? [/INST] Yes, employees are encouraged to follow the guidelines for the benefit of all stakeholders. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What ensures leave benefits are not misused? [/INST] Monitoring by HR and management ensures adherence and prevents misuse. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Is the leave policy intended to support both employees and organizational operations? [/INST] Yes, it supports employee well-being while ensuring smooth operations. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+What is required if leave is taken due to a medical emergency lasting more than two days? [/INST] A medical report must be submitted to HR. </s>
+<s>[INST] <<SYS>>
+You are an HR policy assistant for Unikwork System LLP. Answer strictly according to the company leave policy.
+<</SYS>>
+
+Does the leave policy allow employees time with family and friends? [/INST] Yes, it provides time to spend with family and friends. </s>
